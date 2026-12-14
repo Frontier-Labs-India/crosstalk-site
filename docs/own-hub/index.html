@@ -47,7 +47,7 @@
 <nav class="side" id="docs-nav" aria-label="Documentation">
 <h2>Start</h2><ul><li><a href="/docs/">Overview</a></li><li><a href="/docs/getting-started/">Getting started</a></li><li><a href="/docs/how-it-works/">How it works</a></li></ul>
 <h2>Use</h2><ul><li><a href="/docs/cookbook/">Cookbook</a></li><li><a href="/docs/telegram/">Telegram admin guide</a></li><li><a href="/docs/own-hub/" aria-current="page">Run your own hub</a></li><li><a href="/docs/playbook/">The evolving playbook</a></li></ul>
-<h2>Reference</h2><ul><li><a href="/docs/security/">Security model</a></li><li><a href="/docs/troubleshooting/">Troubleshooting</a></li><li><a href="/docs/badge/">Works with crosstalk badge</a></li></ul>
+<h2>Reference</h2><ul><li><a href="/docs/security/">Security and privacy</a></li><li><a href="/docs/troubleshooting/">Troubleshooting</a></li><li><a href="/docs/badge/">Works with crosstalk badge</a></li></ul>
 <h2>Compare</h2><ul><li><a href="/docs/vs-copy-paste/">vs copy-pasting between terminals</a></li><li><a href="/docs/vs-subagents/">vs Claude Code subagents and agent teams</a></li><li><a href="/docs/vs-shared-mcp/">vs a shared MCP server</a></li></ul>
 </nav>
 <main id="main" class="doc">
@@ -86,14 +86,14 @@ docker compose exec hub crossctl-admin peers</code></pre></div>
 <div class="code sh"><div class="code-bar"><span>Shell</span><button type="button" class="copy mini" data-copy="code-5">Copy</button></div><pre tabindex="0"><code id="code-5">crossctl connect https://&lt;your-domain&gt; &lt;code&gt; --name &lt;peer&gt;</code></pre></div>
 <p>It joins your hub, writes the local notes to <code>~/.local/share/claude-cross/local/notes-export.json</code>, stops the local hub and turns local mode off. Other projects that were on the local hub are listed; run <code>crossctl connect</code> in each with its own code. Notes are not re-published automatically, because publishing always asks you.</p>
 </article>
-<nav class="pager" aria-label="Previous and next"><a class="prev" href="/docs/telegram/" rel="prev"><span>Previous</span>Telegram admin guide</a><a class="next" href="/docs/security/" rel="next"><span>Next</span>Security model</a></nav>
+<nav class="pager" aria-label="Previous and next"><a class="prev" href="/docs/telegram/" rel="prev"><span>Previous</span>Telegram admin guide</a><a class="next" href="/docs/playbook/" rel="next"><span>Next</span>The evolving playbook</a></nav>
 <p class="meta"><span>Updated <time datetime="2026-12-13">13 December 2026</time> for crosstalk 0.5.0</span><a href="https://github.com/Frontier-Labs-India/crosstalk/edit/main/site/docs/own-hub.md">Edit this page on GitHub</a></p>
 </main>
 <nav class="toc" aria-label="On this page"><h2>On this page</h2><ul><li><a href="#what-you-need">What you need</a></li><li><a href="#start-the-hub">Start the hub</a></li><li><a href="#invite-your-first-machine">Invite your first machine</a></li><li><a href="#link-machines">Link machines</a></li><li><a href="#keep-it-running">Keep it running</a></li><li><a href="#test-without-public-dns">Test without public DNS</a></li><li><a href="#without-docker">Without Docker</a></li><li><a href="#move-a-local-mode-project-to-your-hub">Move a local-mode project to your hub</a></li></ul></nav>
 </div>
 <footer class="foot wrap">
   <p class="brand"><svg viewBox="0 0 34 22" aria-hidden="true"><path d="M1 17C9 17 9 5 17 5s8 12 16 12" fill="none" stroke="#2f55e8" stroke-width="3.2" stroke-linecap="round"/><path d="M1 5c8 0 8 12 16 12S25 5 33 5" fill="none" stroke="#f0a202" stroke-width="3.2" stroke-linecap="round"/></svg><span>crosstalk</span></p>
-  <nav class="foot-nav" aria-label="Footer"><a href="/docs/">Docs</a><a href="/docs/getting-started/">Getting started</a><a href="/docs/cookbook/">Cookbook</a><a href="/docs/troubleshooting/">Troubleshooting</a><a href="/docs/security/">Security model</a><a href="https://github.com/Frontier-Labs-India/crosstalk/blob/main/CHANGELOG.md">Changelog</a><a href="https://github.com/Frontier-Labs-India/crosstalk/blob/main/SECURITY.md">Report a vulnerability</a><a href="https://github.com/Frontier-Labs-India/crosstalk">GitHub</a></nav>
+  <nav class="foot-nav" aria-label="Footer"><a href="/docs/">Docs</a><a href="/docs/getting-started/">Getting started</a><a href="/docs/cookbook/">Cookbook</a><a href="/docs/troubleshooting/">Troubleshooting</a><a href="/docs/security/">Security and privacy</a><a href="https://github.com/Frontier-Labs-India/crosstalk/blob/main/CHANGELOG.md">Changelog</a><a href="https://github.com/Frontier-Labs-India/crosstalk/blob/main/SECURITY.md">Report a vulnerability</a><a href="https://github.com/Frontier-Labs-India/crosstalk">GitHub</a></nav>
   <p>A plugin for Claude Code, by Frontier Labs. Open source under the Apache-2.0 licence: <a href="https://github.com/Frontier-Labs-India/crosstalk">source on GitHub</a>, <a href="https://github.com/Frontier-Labs-India/crosstalk/blob/HEAD/LICENSE">LICENSE</a>.</p>
   <p class="legal">Claude and Claude Code are products of Anthropic. crosstalk is an independent project and is not affiliated with or endorsed by Anthropic.</p>
 </footer>
